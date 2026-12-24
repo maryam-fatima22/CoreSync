@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build files
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Project data
+backend/data/
+
+# Logs
+*.log
